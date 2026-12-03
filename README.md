@@ -1,87 +1,84 @@
-# Hi, I'm Shreya Tripathi 👋
+<div align="center">
 
-### MCA Student | Full-Stack Developer | Data & Problem-Solving Enthusiast
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:172554,50:4338CA,100:7C3AED&height=190&section=header&text=Shreya%20Tripathi&fontSize=48&fontColor=FFFFFF&animation=fadeIn&desc=MCA%20Student%20%7C%20Software%20Developer&descAlignY=72&descSize=18" width="100%" alt="Shreya Tripathi — MCA Student and Software Developer" />
 
-I enjoy building practical web applications, exploring data-driven solutions, and learning technologies that help turn ideas into useful products. I’m currently pursuing my MCA and strengthening my skills through hands-on projects.
+<p>
+  <a href="https://shreya-tripathi.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/shreya-tripathi-570468358"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Shreya051104"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:shreyatripathi051104@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://shreya-tripathi.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreya-tripathi-570468358)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shreyatripathi051104@gmail.com)
+</div>
 
----
+## About
 
-## 👩‍💻 About Me
+I'm an MCA student at **Alliance University**, interested in building practical web applications, backend services, and data-driven tools. I enjoy taking an idea, turning it into a working project, and improving the code, usability, and documentation.
 
-- 🎓 Currently pursuing a **Master of Computer Applications (MCA)** at Alliance University.
-- 💻 Interested in full-stack development, backend engineering, and data analytics.
-- 🧩 I like learning by building projects and solving real-world problems.
-- 🌱 Continuously improving my programming, database, and software-development skills.
-- 🤝 Open to learning opportunities, collaboration, and entry-level software-development roles.
+- 🎓 **Education:** Master of Computer Applications (MCA) — currently pursuing
+- 💻 **Focus areas:** Full-stack development, backend development, databases, and applied analytics
+- 🧩 **Working style:** Build, test, document, and iterate
+- 🤝 **Interests:** Software development opportunities, collaborative projects, and continuous learning
 
-## 🛠️ Technologies & Tools
+## Technologies used across my projects
 
-**Languages**  
-Java · Python · JavaScript · C++ · SQL
+**Languages:** Python · JavaScript · SQL · HTML · CSS
 
-**Frontend**  
-React · HTML5 · CSS3 · Angular
+**Frontend:** React · Vite · HTML5 · CSS3
 
-**Backend & Frameworks**  
-Flask · FastAPI · Node.js · Express.js · Spring Boot
+**Backend and APIs:** Flask · Node.js · Express.js · Django
 
-**Databases & Data**  
-MySQL · SQLite · MongoDB · Pandas · Power BI
+**Databases and data:** SQLite · MySQL · MongoDB · pandas · Power BI
 
-**Tools**  
-Git · GitHub · VS Code · Linux
+**Tools:** Git · GitHub · VS Code · Jupyter Notebook
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### [PharmaOptima – Pharmaceutical Analytics](https://github.com/Shreya051104/DataScience-Pharmaoptima_Analytics)
-A pharmaceutical analytics application combining a web interface, backend services, and data analysis to explore medicine and market-related information.
+### [PharmaOptima — Pharmaceutical Tracking & Analytics](https://github.com/Shreya051104/DataScience-Pharmaoptima_Analytics)
+A web dashboard for medicine inventory and patient-record workflows, with pharmaceutical dataset analytics.
 
-**Technologies:** React, Vite, Flask, Python, SQLite, Pandas, Power BI
+**Technologies:** React, Vite, Python, Flask, SQLite, pandas
 
 ### [PharmaOptima — Data Science Case Study](https://github.com/Shreya051104/ADST)
-A complementary pharmaceutical market-analysis project with Python notebooks, dataset work, visualizations, and a Power BI template.
+A complementary pharmaceutical market-analysis project with dataset exploration, notebooks, visualizations, and a Power BI template.
 
-**Technologies:** Python, pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Power BI
+**Technologies:** Python, pandas, Jupyter Notebook, Power BI
+
+### [ReliefLink India](https://github.com/Shreya051104/ReliefLink-Frontend-Project)
+A relief-resource coordination prototype connecting NGOs, shelters, donors, volunteers, and people seeking assistance.
+
+**Technologies:** HTML, CSS, JavaScript, Node.js, Express, SQLite
 
 ### [Online Quiz Portal](https://github.com/Shreya051104/flask-online-quiz-portal)
-A Flask-based quiz application with user flows, quiz management, scoring, and a SQLite database.
+A student and teacher quiz portal with account login, quiz attempts, automatic scoring, and result tracking.
 
 **Technologies:** Python, Flask, SQLite, Jinja2
 
-### [ReliefLink – Frontend Project](https://github.com/Shreya051104/ReliefLink-Frontend-Project)
-A project focused on connecting people with support resources through a clear, accessible web experience.
-
-**Technologies:** Web frontend technologies
-
 ### [Smart Parking Management System](https://github.com/Shreya051104/smart-parking-management-system)
-A parking-management project built around managing parking operations through a web application.
+A Django and MySQL application for parking-slot management, reservations, and administrator workflows.
 
 **Technologies:** Python, Django, MySQL
 
 ### [Advanced To-Do List](https://github.com/Shreya051104/Advanced-todo-list)
-A task-management project focused on organizing day-to-day activities.
+A task-management application for organizing everyday work.
 
 ### [Front-End Practice](https://github.com/Shreya051104/Front-End)
 A collection of frontend learning exercises and practice work.
 
-> Project descriptions and technology lists above are intentionally kept to the scope of the repository documentation; please update them as each project evolves.
+## Education
 
-## 🎓 Education
-
-- **Master of Computer Applications (MCA)** — Alliance University *(Pursuing)*
+- **Master of Computer Applications (MCA)** — Alliance University *(Currently pursuing)*
 - **Bachelor of Computer Applications (BCA)** — DIT University *(2023–2026)*
 
-## 📫 Connect With Me
+## Connect
 
-- **Portfolio:** [shreya-tripathi.vercel.app](https://shreya-tripathi.vercel.app)
-- **LinkedIn:** [Shreya Tripathi](https://www.linkedin.com/in/shreya-tripathi-570468358)
-- **Email:** [shreyatripathi051104@gmail.com](mailto:shreyatripathi051104@gmail.com)
-- **GitHub:** [@Shreya051104](https://github.com/Shreya051104)
+<p>
+  <a href="https://shreya-tripathi.vercel.app">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/shreya-tripathi-570468358">LinkedIn</a> ·
+  <a href="mailto:shreyatripathi051104@gmail.com">Email</a> ·
+  <a href="https://github.com/Shreya051104">GitHub</a>
+</p>
 
----
-
-*Thanks for visiting my profile! Feel free to explore my repositories and connect.* 
+<div align="center">
+  <i>Thanks for visiting my profile. Feel free to explore my projects and connect!</i>
+</div>
