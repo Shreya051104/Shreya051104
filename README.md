@@ -42,6 +42,11 @@ A pharmaceutical analytics application combining a web interface, backend servic
 
 **Technologies:** React, Vite, Flask, Python, SQLite, Pandas, Power BI
 
+### [PharmaOptima — Data Science Case Study](https://github.com/Shreya051104/ADST)
+A complementary pharmaceutical market-analysis project with Python notebooks, dataset work, visualizations, and a Power BI template.
+
+**Technologies:** Python, pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Power BI
+
 ### [Online Quiz Portal](https://github.com/Shreya051104/flask-online-quiz-portal)
 A Flask-based quiz application with user flows, quiz management, scoring, and a SQLite database.
 
